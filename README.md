@@ -25,13 +25,13 @@ And when a plugin isn't quite enough... that's usually where the fun starts. �
 | Area | Technologies |
 |---|---|
 | 🌐 Web | PHP, WordPress, WooCommerce, HTML, CSS, JavaScript |
-| 💻 Backend | C#, .NET, ASP.NET, .NET Core, Laravel |
+| 💻 Backend | C#, .NET, ASP.NET, .NET Core, Laravel | Py
 | 📱 Mobile | Android |
 | 🔌 Integrations | REST APIs, WebSockets, payment & booking APIs |
-| 🗄️ Databases | MS SQL, MariaDB, PostgreSQL |
+| 🗄️ Databases | MS SQL, MariaDB, PostgreSQL | NoSql
 | 🔍 Search | SEO, GEO |
 | 🤖 AI | AI tools, automation & experiments |
-| 🐳 Other | Git, Docker, Bootstrap, jQuery |
+| 🐳 Other | Git, Docker, Bootstrap, jQuery | TS
 
 ---
 
