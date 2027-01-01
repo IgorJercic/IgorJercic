@@ -62,6 +62,8 @@ Custom CMS, ERP functionality, reporting tools and applications that solve very 
 - API integrations
 - Custom web applications
 - E-commerce & B2B solutions
+- AI integrations
+- CI/CD Pipelines
 
 ---
 
